@@ -1,2 +1,2 @@
 # Basics
-## [Terminology](terminology.md)
+## [Terminology](Terminology)
